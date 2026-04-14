@@ -43,6 +43,11 @@ Each data structure has two versions:
 |------|-------------|-----------------|
 | `union_find.cpp` | Union by Rank, Union by Size, Path Compression | Nearly O(1) amortized (inverse Ackermann) |
 
+### Important to Revise Algorithms
+| File | Description | Applications |
+|------|-------------|--------------|
+| `Difference_Array.md` | Additive & Multiplicative Difference Array | Range updates, LC 3655 (XOR After Range Multiplication Queries II) |
+
 ## 🙏 Credits
 
 All implementations follow the teaching style of **Striver (Raj Vikramaditya)** from [takeUforward](https://takeuforward.org/).
