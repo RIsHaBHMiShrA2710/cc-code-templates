@@ -22,6 +22,8 @@ Each data structure has two versions:
 └── union-find/
     ├── union_find.cpp                      # DisjointSet: unionByRank, unionBySize, path compression
     └── union_find_commented.cpp
+└── Important to revise algorithms/
+    └── Difference_Array.md                 # Detailed guide on Standard and Multiplicative Difference Arrays (LC 3655)
 ```
 
 ## 📝 Templates
